@@ -1,0 +1,24 @@
+/* #cont>h1{
+    color: blue;
+}
+#cont h1{
+    color: blue;
+}
+#cont h1+p{
+    color: blue;
+}
+#cont>h1~p{
+    color: yellow;
+} */
+#numbers>li:first-child{
+    color:orange;
+}
+/* li:last-child{
+    color:orange;
+}
+li:nth-child(3){
+    color:pink
+}
+li:nth-child(2n){
+    color:green
+} */

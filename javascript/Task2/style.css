@@ -1,0 +1,231 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+   
+    display: flex;
+    justify-content: space-around;
+}
+h1{
+    padding: 20px;
+}
+ul{
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+ 
+}
+nav>h1::first-letter{
+    color: orangered;
+}
+nav>ul>li:first-child{
+    color: orangered;
+}
+li{
+    padding: 20px;
+}
+img{
+    width: 100%;
+}
+.text1,.text2{
+text-align: center;
+margin: 2rem;
+}
+.text1 p{
+    font-size: 1.2rem;
+    line-height: 2.2rem;
+}
+.text1 h2{
+    font-weight: 500;
+}
+.logo{
+    display:flex;
+    justify-content: space-around;
+}
+.logo div{
+    height: 10rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;   
+    align-items: center;
+    margin:2rem
+}
+.fa-gears,.fa-planet-ringed,.fa-heart,.fa-laptop,.fa-rocket, .fa-camera{
+    background-color:orangered;
+    border-radius: 100%;
+    font-size: 2rem;
+    color: white;
+    padding: 1rem 1rem;
+}
+.logo div h5{
+font-weight: 500;
+}
+.text2 h2{
+    font-size: 2rem;
+    font-weight: 500;
+    line-height: 5rem;
+}
+
+.text2 p{
+    font-weight: 100;
+    color: grey;
+}
+.img{
+    display: flex;
+    padding: 6rem;
+}
+.logocontent{
+    display: flex;
+    margin:5rem ;
+}
+.content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:30%;
+    margin: auto;
+}
+.content1{
+    margin-left: 1rem;
+
+}
+.content1 h5{
+font-size: 1.3rem;
+font-weight: 600;
+margin-bottom: 1rem;
+}
+
+.content1 p{
+    font-weight: 100;
+    color: grey;
+}
+
+.purchase{
+    background-color: tomato;
+        margin:0;
+    padding: 6rem;
+}
+.purchase h2{
+    color: white;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+.purchase p{
+    font-size: 14px;  
+    color: white;
+    margin-bottom: 2.5rem;
+}
+button{
+    border-radius: 1.5rem;
+    padding: 0.8rem;
+    border: none;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+.people{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width:80%;
+    margin:auto;
+    padding: 4rem;
+}
+.people p{
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+}
+.people h4{
+    font-size: 1.5rem;
+    
+    margin-bottom: 5rem;
+
+}
+.people1{
+    display: flex;
+}
+.peoplecontent{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.peoplecontent img{
+    height:8rem;
+    width:9rem;
+    border-radius: 20px;
+    margin-bottom: 1.5rem;
+    
+}
+.peoplecontent h2{
+    margin-bottom: 1rem;
+}
+.peoplecontent p{
+  text-align: center;
+  font-size: 1rem;
+  color:grey
+}
+footer div{
+    display: flex;
+    justify-content: space-around;
+    background-color: black;
+    color: rgba(255, 255, 255, 0.727);
+    font-weight: 200;
+}
+.pre-footer{
+    display:flex;
+    justify-content:space-around;
+    padding: 4rem;
+    background-color: rgb(40, 39, 39);
+    color: rgba(255, 255, 255, 0.653);
+}
+footer div p{
+    padding: 1.5rem;
+}
+.multi h1,.recent h1,.contact h1{
+margin-left: -1rem;
+font-weight: 500;
+margin-bottom: 2rem;
+color: aliceblue;
+}
+.recent h1,.contact h1{
+    
+    font-size:1.5rem;
+    
+    }
+.multi p{
+    line-height: 1.8rem;
+    margin-bottom: 2rem;
+    font-weight: 300;
+}
+.recent{
+    width:30%
+}
+.recent p{
+    line-height: 1.8rem;
+    margin: 1rem;
+    font-weight: 300;   
+    margin-left:-3px ;
+   
+}
+
+.fa-facebook,.fa-twitter,.fa-linkedin,.fa-pinterest,.fa-google-plus{
+    margin-right: 1rem;
+    font-size: 1.2rem;
+    background-color: black;
+    border-radius: 100%;
+    padding: 0.6rem 0.6rem;
+    color: white;
+}
+
+.contact p{
+    margin: 1rem;
+    line-height:2rem;
+
+}
+.fa-house,.fa-phone,.fa-envelope{
+    color: white;
+    font-size: 1.5rem;
+    margin-right: 1rem;
+}

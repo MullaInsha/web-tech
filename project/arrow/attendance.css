@@ -1,0 +1,74 @@
+*{
+  
+    font-family: "Grey Qo", cursive;
+    font-weight: 400;
+
+}
+body{
+    margin: 0;
+}
+section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   height:100vh;
+   animation: identifier 3s infinite linear;
+
+}
+section>div{
+    background-color: brown;
+    padding: 2rem;
+    width:25%;
+    text-align: center;
+    color: white;
+}
+section>div>h2{
+    font-size: 2rem;
+}
+section>div>h1{
+    font-size: 4rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+section>div>button{
+    width:30%;
+    height: 4rem;
+    font-size: 1.5rem;
+    color: red;
+    border: none;
+    border-radius: 5px;
+    margin-right: 1rem;
+    background-color: black;
+
+}
+section>div>button:active{
+    background-color: white;
+    cursor: pointer;
+}
+@media(max-width:600px){
+    section div{
+        width: 60%;
+    }
+}
+@media((min-width:601px) and(max-width:1000px) ){
+    section div{
+        width: 60%;
+    }
+}
+@keyframes identifier {
+    0%{
+        background-color: aqua;
+    }
+    25%{
+        background-color: green;
+    }
+    50%{
+        background-color: yellow;
+    }
+    75%{
+        background-color: blue;
+    }
+    100%{
+        background-color: red;
+    }
+}

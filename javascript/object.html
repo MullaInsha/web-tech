@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- <script src="object.js"></script> -->
+  </head>
+  <body>
+    <script>
+      // Creating a simple JavaScript object
+      let student = {
+        name: "Rahul", // String property
+        age: 21, // Number property
+        rollNumber: 101, // Number property
+        subjects: ["Math", "Science", "English"], // Array property
+        isPassed: true, // Boolean property
+        address: {
+          // Nested object
+          city: "Mumbai",
+          pincode: 400001,
+        },
+      };
+
+      // Accessing object properties
+      console.log(student.name); // Rahul
+      console.log(student.age); // 21
+      console.log(student.subjects[0]); // Math
+      console.log(student.address.city); // Mumbai
+
+      // Updating property
+      student.age = 22;
+      console.log(student.age); // 22
+
+      // Adding new property dynamically
+      student.college = "Mumbai University";
+      console.log(student.college); // Mumbai University
+
+      // Deleting a property
+      delete student.rollNumber;
+      console.log(student.rollNumber); // undefined
+    </script>
+  </body>
+</html>

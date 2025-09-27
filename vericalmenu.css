@@ -1,0 +1,70 @@
+/* a:hover{
+    text-decoration: none;
+} */
+/* h1:hover a{
+    text-decoration: none;
+    color:aqua
+} */
+/* div:hover a{
+    text-decoration: none;
+    color:red;
+} */
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url(images.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+nav {
+    background-color: rgba(45, 125, 157, 0.486);
+    width: 10%;
+    height: 100vh;
+
+}
+
+#cont {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: aqua;
+    padding: 20px;
+    display: block;
+}
+
+a:hover {
+    background-color: black
+}
+
+/* #menu{
+  
+    padding: 0;
+    margin: 0;
+    background-color: brown;
+    display: none;
+    position: relative;
+} */
+#drop {
+    position: relative;
+}
+
+#menu {
+
+    padding: 0;
+    margin: 0;
+    background-color: brown;
+    top: 0%;
+    left: 100%;
+    position: absolute;
+    display: none;
+    list-style-type: none;
+}
+
+#drop:hover #menu {
+    display: block;
+}

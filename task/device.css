@@ -1,0 +1,59 @@
+body
+{
+    background-color: red;
+}
+h1
+{
+    color:white;
+}
+#dk
+{
+display: block;
+}
+#tb
+{
+display: none;
+}
+#mb
+{
+display: none;
+}
+/* --------------mobile-------------- */
+/* if-else condition */
+@media(max-width:600px) 
+{
+    body
+    {
+        background-color: yellow;
+    }
+    #mb{
+        display: block;
+    }
+    #tb
+    {
+    display: none;
+    }
+    #dk
+    {
+    display: none;
+    }
+}
+/* ----------tab----------- */
+@media(min-width:601px) and (max-width:1000px)
+{
+    body
+    {
+        background-color: blue;
+    }
+    #mb{
+        display: none;
+    }
+    #tb
+    {
+    display: block;
+    }
+    #dk
+    {
+    display: none;
+    }
+}

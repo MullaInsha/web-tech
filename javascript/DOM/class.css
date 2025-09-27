@@ -1,0 +1,18 @@
+.fa-regular{
+    position: absolute;
+    top:10%;
+    left:17%;
+    display: none;
+    
+}
+div{
+    position: relative;
+}
+.first{
+    display: inline;
+}
+input{
+    width:19%;
+    padding-right: 3%;
+    box-sizing: border-box;
+}

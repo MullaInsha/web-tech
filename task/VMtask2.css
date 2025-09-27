@@ -1,0 +1,45 @@
+body{
+    padding: 0;
+    margin: 0;
+    background-image: url(image.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+}
+nav{
+    background-color: rgba(155, 7, 32, 0.501);
+    width: 12%;
+    height: 100vh;
+}
+ul{
+    margin: 0;
+    padding: 0;
+
+}
+a{
+    padding: 20px;
+    text-decoration: none;
+    color: white;
+    display: block;
+   
+}
+a:hover{
+    background-color: black;
+}
+#menu,#menu1{
+     background-color: brown;
+    display: none;
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    background-color: brown;
+    display: none;
+    left: 100%;
+    top:0%;
+    position: absolute;
+}
+#drop,#drop1{
+    position: relative;
+}
+#drop:hover #menu,#drop1:hover #menu1{
+    display: block;
+}

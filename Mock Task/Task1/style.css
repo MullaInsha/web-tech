@@ -1,0 +1,40 @@
+section{
+    margin-top: 1rem;
+    display:flex;
+    justify-content: center;
+    text-align: center;
+    height: 30vh;
+}
+div{
+    border: 2px solid black;
+    margin-right: 2rem;
+    padding: 2rem;
+}
+h1{
+    background-color: aqua;
+    font-size: 3rem;
+    align-items: center;
+    color: red;
+}
+button{
+    font-size: 2rem;
+    margin-right: 30px;
+}
+div>h2{
+    font-size: 3rem;
+  text-align: center;
+}
+.final{
+display: flex;
+align-items: center;
+justify-content: center;
+border: none;
+
+}
+p{
+    font-size: 3rem;
+    text-align: center;
+    color: red;
+    margin-top: -1rem;
+   
+}

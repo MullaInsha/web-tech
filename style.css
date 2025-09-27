@@ -1,0 +1,42 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-image: linear-gradient(to bottom right,pink,orange,red);
+    height: 100vh;
+}
+nav{
+background-color: black;
+
+}
+#ul{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    list-style-type: none;
+}
+
+a{ color:white;
+    padding: 20px;
+    text-decoration: none;
+    display: inline-block;
+}
+a:hover{
+    color: rgb(219, 10, 28);
+    background-color: white;
+}
+#menu1,#menu2{
+display: none;
+background-color: pink;
+position: absolute;
+margin: 0;
+padding: 0px;
+list-style-type: none;
+}
+#drop1:hover #menu1{
+    display: block;
+}
+#drop2:hover #menu2{
+    display: block;
+}
+
+   

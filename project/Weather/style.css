@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+section{
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+flex-direction: column;
+}
+section>div{
+    background-color: aqua;
+    width:30%;
+    padding: 1rem;
+    /* display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10%; */
+}
+section>div>input{
+    height: 3rem;
+    padding: 1rem;
+    margin-right: 10px;
+    outline:none
+
+}
+section>div>button{
+    height: 3rem;
+    padding: 0 1rem;
+    border-radius: 5px;
+    color: brown;
+    background-color: rgb(173, 172, 172);
+}
+section>div>button:active{
+    background-color: white;
+}
